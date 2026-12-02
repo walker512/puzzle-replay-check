@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "puzzle": {
+    "grid": [
+      "...#",
+      "##..",
+      "...."
+    ],
+    "start": [
+      0,
+      0
+    ],
+    "goal": [
+      2,
+      3
+    ]
+  },
+  "replay": {
+    "puzzle_sha256": "b9ceb2b408fd15b2ca71f7681092bdd438367939093281858b279b48e666de0c",
+    "moves": "RRDRD"
+  }
+}
